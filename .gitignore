@@ -1,0 +1,11 @@
+# Claude Image Paste screenshots
+.claude-images/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# System
+.DS_Store
+Thumbs.db
